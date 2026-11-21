@@ -47,16 +47,22 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://formfino.vercel.app"><img src="assets/formfino.jpg" alt="FormFino" width="49%" align="left"></a>
-      <h3>FormFino</h3>
-      <p>Photos, signatures and PDFs sized to a form's exact upload rules, read from a screenshot. Nothing is uploaded.</p>
-      <ul>
-        <li><b>2.1 MB → 46 KB</b> photo at exactly 200 × 230 px; <b>11.6 MB → 484 KB</b> scanned PDF</li>
-        <li><b>69</b> PDF, image, text and data tools, all in the browser</li>
-        <li><b>91</b> browser checks and <b>54</b> unit tests</li>
-      </ul>
-      <p><i>Next.js · TypeScript · pdf-lib · PDF.js · Tesseract.js</i></p>
-      <p><a href="https://formfino.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/formfino">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#formfino">Case study</a></p>
+      <table>
+        <tr>
+          <td width="50%" valign="top"><a href="https://formfino.vercel.app"><img src="assets/formfino.jpg" alt="FormFino" width="100%"></a></td>
+          <td width="50%" valign="top">
+            <h3>FormFino</h3>
+            <p>Photos, signatures and PDFs sized to a form's exact upload rules, read from a screenshot. Nothing is uploaded.</p>
+            <ul>
+              <li><b>2.1 MB → 46 KB</b> photo at exactly 200 × 230 px</li>
+              <li><b>11.6 MB → 484 KB</b> scanned PDF under a 500 KB cap</li>
+              <li><b>69</b> file tools, <b>145</b> automated checks</li>
+            </ul>
+            <p><i>Next.js · TypeScript · pdf-lib · PDF.js · Tesseract.js</i></p>
+            <p><a href="https://formfino.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/formfino">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#formfino">Case study</a></p>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
