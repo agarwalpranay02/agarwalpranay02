@@ -20,8 +20,8 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://leafcheckup.vercel.app"><img src="assets/leafcheckup.jpg" alt="LeafCheckup" width="100%"></a>
+    <td width="46%" valign="top"><a href="https://leafcheckup.vercel.app"><img src="assets/leafcheckup.jpg" alt="LeafCheckup" width="100%"></a></td>
+    <td valign="top">
       <h3>LeafCheckup</h3>
       <p>Crop disease diagnosis from one leaf photo, running entirely in the phone's browser.</p>
       <ul>
@@ -32,8 +32,10 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
       <p><i>PyTorch · EfficientNet-B0 · ONNX Runtime Web · Next.js · FastAPI · PostgreSQL</i></p>
       <p><a href="https://leafcheckup.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/leafcheckup">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#leafcheckup">Case study</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://tinymotion.vercel.app"><img src="assets/tinymotion.jpg" alt="TinyMotion" width="100%"></a>
+  </tr>
+  <tr>
+    <td width="46%" valign="top"><a href="https://tinymotion.vercel.app"><img src="assets/tinymotion.jpg" alt="TinyMotion" width="100%"></a></td>
+    <td valign="top">
       <h3>TinyMotion</h3>
       <p>Human activity recognition from phone motion sensors, small enough for a microcontroller.</p>
       <ul>
@@ -46,23 +48,17 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <table>
-        <tr>
-          <td width="50%" valign="top"><a href="https://formfino.vercel.app"><img src="assets/formfino.jpg" alt="FormFino" width="100%"></a></td>
-          <td width="50%" valign="top">
-            <h3>FormFino</h3>
-            <p>Photos, signatures and PDFs sized to a form's exact upload rules, read from a screenshot. Nothing is uploaded.</p>
-            <ul>
-              <li><b>2.1 MB → 46 KB</b> photo at exactly 200 × 230 px</li>
-              <li><b>11.6 MB → 484 KB</b> scanned PDF under a 500 KB cap</li>
-              <li><b>69</b> file tools, <b>145</b> automated checks</li>
-            </ul>
-            <p><i>Next.js · TypeScript · pdf-lib · PDF.js · Tesseract.js</i></p>
-            <p><a href="https://formfino.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/formfino">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#formfino">Case study</a></p>
-          </td>
-        </tr>
-      </table>
+    <td width="46%" valign="top"><a href="https://formfino.vercel.app"><img src="assets/formfino.jpg" alt="FormFino" width="100%"></a></td>
+    <td valign="top">
+      <h3>FormFino</h3>
+      <p>Photos, signatures and PDFs sized to a form's exact upload rules, read from a screenshot. Nothing is uploaded.</p>
+      <ul>
+        <li><b>2.1 MB → 46 KB</b> photo at exactly 200 × 230 px</li>
+        <li><b>11.6 MB → 484 KB</b> scanned PDF under a 500 KB cap</li>
+        <li><b>69</b> file tools and <b>145</b> automated checks</li>
+      </ul>
+      <p><i>Next.js · TypeScript · pdf-lib · PDF.js · Tesseract.js</i></p>
+      <p><a href="https://formfino.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/formfino">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#formfino">Case study</a></p>
     </td>
   </tr>
 </table>
