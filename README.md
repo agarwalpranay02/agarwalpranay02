@@ -61,6 +61,20 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
       <p><a href="https://formfino.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/formfino">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#formfino">Case study</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="46%" valign="top"><a href="https://augleak.vercel.app"><img src="assets/augleak.jpg" alt="AugLeak" width="100%"></a></td>
+    <td valign="top">
+      <h3>AugLeak</h3>
+      <p>Finds the test images an image model has already seen: augmented copies that leak across a train/test split, found from the pixels alone, in the browser.</p>
+      <ul>
+        <li><b>98.2% → 73.6%</b> reported vs fresh-photo accuracy on a leaky random split</li>
+        <li><b>51%</b> of a public brain-MRI test set found in its training set</li>
+        <li><b>29 / 75</b> same images flagged as the Python reference, in 8 s in the browser</li>
+      </ul>
+      <p><i>Python · NumPy · SciPy · PyTorch · TypeScript · Web Workers · Next.js</i></p>
+      <p><a href="https://augleak.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/augleak">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#augleak">Case study</a></p>
+    </td>
+  </tr>
 </table>
 
 ## Research
