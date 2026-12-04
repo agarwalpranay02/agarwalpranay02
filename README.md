@@ -37,13 +37,13 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
     <td width="46%" valign="top"><a href="https://augleak.vercel.app"><img src="assets/augleak.jpg" alt="AugLeak" width="100%"></a></td>
     <td valign="top">
       <h3>AugLeak</h3>
-      <p>Finds the test images an image model has already seen: augmented copies that leak across a train/test split, found from the pixels alone, in the browser.</p>
+      <p>Finds the test images an image model has already seen: flipped, rotated and filtered copies that leak across a train/test split, found from the pixels alone, on the device. Installs as an app on phones and computers.</p>
       <ul>
         <li><b>98.2% → 73.6%</b> reported vs fresh-photo accuracy on a leaky random split</li>
-        <li><b>51%</b> of a public brain-MRI test set found in its training set</li>
-        <li><b>29 / 75</b> same images flagged as the Python reference, in 8 s in the browser</li>
+        <li><b>≥ 32%</b> of a public brain-MRI benchmark's test images are copies of training images</li>
+        <li><b>0.76 vs 0.20</b> average precision at recovering hidden copies, against ImageNet embeddings</li>
       </ul>
-      <p><i>Python · NumPy · SciPy · PyTorch · TypeScript · Web Workers · Next.js</i></p>
+      <p><i>Python · PyTorch · OpenCLIP · SciPy · TypeScript · Web Workers · Next.js · PWA</i></p>
       <p><a href="https://augleak.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/augleak">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#augleak">Case study</a></p>
     </td>
   </tr>
