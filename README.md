@@ -41,6 +41,7 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
       <ul>
         <li><b>98.2% → 73.6%</b> reported vs fresh-photo accuracy on a leaky random split</li>
         <li><b>≥ 32%</b> of a public brain-MRI benchmark's test images are copies of training images</li>
+        <li><b>97.9% → 39.2%</b> reported vs fresh-photo accuracy on full-resolution field photos (seven public datasets audited)</li>
         <li><b>0.76 vs 0.20</b> average precision at recovering hidden copies, against ImageNet embeddings</li>
       </ul>
       <p><i>Python · PyTorch · OpenCLIP · SciPy · TypeScript · Web Workers · Next.js · PWA</i></p>
