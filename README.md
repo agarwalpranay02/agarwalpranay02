@@ -42,6 +42,7 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
         <li><b>98.85% → 87.03%</b> internal vs held-out CIFAR accuracy for a fully fine-tuned vision transformer (three seeds)</li>
         <li><b>10/10</b> disjoint CIFAR panels reversed the SSCD and DINOv2 ranking with one neighbour at full exposure (3,000 queries)</li>
         <li><b>97.9% → 39.2%</b> internal vs screened holdout accuracy on PlantDoc-Aug (seven public datasets audited)</li>
+        <li><a href="https://augleak.vercel.app/paper/results#selection"><b>29.2 points</b> lost on separate CIFAR test photos</a> when every validation photo had a training copy. Pixel filtering reduced the loss to 17.47 points and SSCD filtering to zero.</li>
         <li><b>0.732 / 0.683 / 0.598</b> copy-detection AP for pixel views, SSCD and DINOv2 on 12,750 brinjal variants</li>
       </ul>
       <p><i>Python · PyTorch · OpenCLIP · SciPy · TypeScript · Web Workers · Next.js · PWA</i></p>
