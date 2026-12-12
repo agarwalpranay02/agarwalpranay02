@@ -37,11 +37,11 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
     <td width="46%" valign="top"><a href="https://augleak.vercel.app"><img src="assets/augleak.jpg" alt="AugLeak" width="100%"></a></td>
     <td valign="top">
       <h3>AugLeak</h3>
-      <p>Finds the test images an image model has already seen: flipped, rotated and filtered copies that leak across a train/test split, found from the pixels alone, on the device. Installs as an app on phones and computers.</p>
+      <p>Flags possible copies across train and test sets using pixels and class labels on your device. Installs as an app on phones and computers.</p>
       <ul>
         <li><b>98.85% → 87.03%</b> internal vs held-out CIFAR accuracy for a fully fine-tuned vision transformer (three seeds)</li>
-        <li><b>≥ 32%</b> of a public brain-MRI benchmark's test images are copies of training images</li>
-        <li><b>97.9% → 39.2%</b> reported vs fresh-photo accuracy on 160-pixel field photos (seven public datasets audited)</li>
+        <li><b>10/10</b> randomisations reversed the SSCD and DINOv2 ranking when edited siblings entered training (medium edits)</li>
+        <li><b>97.9% → 39.2%</b> internal vs screened holdout accuracy on PlantDoc-Aug (seven public datasets audited)</li>
         <li><b>0.732 / 0.683 / 0.598</b> copy-detection AP for pixel views, SSCD and DINOv2 on 12,750 brinjal variants</li>
       </ul>
       <p><i>Python · PyTorch · OpenCLIP · SciPy · TypeScript · Web Workers · Next.js · PWA</i></p>
