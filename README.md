@@ -39,10 +39,10 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
       <h3>AugLeak</h3>
       <p>Finds the test images an image model has already seen: flipped, rotated and filtered copies that leak across a train/test split, found from the pixels alone, on the device. Installs as an app on phones and computers.</p>
       <ul>
-        <li><b>98.2% → 73.6%</b> reported vs fresh-photo accuracy on a leaky random split</li>
+        <li><b>98.85% → 87.03%</b> internal vs held-out CIFAR accuracy for a fully fine-tuned vision transformer (three seeds)</li>
         <li><b>≥ 32%</b> of a public brain-MRI benchmark's test images are copies of training images</li>
-        <li><b>97.9% → 39.2%</b> reported vs fresh-photo accuracy on full-resolution field photos (seven public datasets audited)</li>
-        <li><b>0.76 vs 0.20</b> average precision at recovering hidden copies, against ImageNet embeddings</li>
+        <li><b>97.9% → 39.2%</b> reported vs fresh-photo accuracy on 160-pixel field photos (seven public datasets audited)</li>
+        <li><b>0.732 / 0.683 / 0.598</b> copy-detection AP for pixel views, SSCD and DINOv2 on 12,750 brinjal variants</li>
       </ul>
       <p><i>Python · PyTorch · OpenCLIP · SciPy · TypeScript · Web Workers · Next.js · PWA</i></p>
       <p><a href="https://augleak.vercel.app"><b>Live</b></a> · <a href="https://github.com/agarwalpranay02/augleak">Code</a> · <a href="https://pranay-agarwal.vercel.app/work#augleak">Case study</a></p>
