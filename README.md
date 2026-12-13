@@ -40,7 +40,7 @@ I turn research into products people can use. At MaxBrain Technologies I went fr
       <p>Flags possible copies across train and test sets using pixels and class labels on your device. Installs as an app on phones and computers.</p>
       <ul>
         <li><b>98.85% → 87.03%</b> internal vs held-out CIFAR accuracy for a fully fine-tuned vision transformer (three seeds)</li>
-        <li><a href="https://augleak.vercel.app/paper/results#replication"><b>6,000 queries</b> across CIFAR-10 and EuroSAT</a>. Edited training copies reversed the one-neighbour ranking in all ten CIFAR panels. On EuroSAT the same classifier stayed ahead in all ten.</li>
+        <li><a href="https://augleak.vercel.app/paper/results#crossover"><b>80 CNN training runs</b> across CIFAR-10 and EuroSAT</a>. Choosing among ten DINOv2 and CLIP classifiers with validation copies cost 9.61 test points on CIFAR-10 and 0.25 on EuroSAT.</li>
         <li><b>97.9% → 39.2%</b> internal vs screened holdout accuracy on PlantDoc-Aug (seven public datasets audited)</li>
         <li><a href="https://augleak.vercel.app/paper/results#selection"><b>29.2 points</b> lost on separate CIFAR test photos</a> when every validation photo had a training copy. Pixel filtering reduced the loss to 17.47 points and SSCD filtering to zero.</li>
         <li><b>0.732 / 0.683 / 0.598</b> copy-detection AP for pixel views, SSCD and DINOv2 on 12,750 brinjal variants</li>
